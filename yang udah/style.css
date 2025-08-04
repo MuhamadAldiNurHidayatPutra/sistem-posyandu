@@ -1,0 +1,215 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: white;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #4CAF50;
+    color: white;
+    font-size: 18px; /* Menetapkan ukuran font yang sama untuk semua elemen dalam header */
+}
+
+/* Logo */
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+header .logo {
+    font-size: 24px;
+}
+
+.input {
+    max-width: 400px; /* Membatasi lebar container agar lebih rapi */
+    min-height: 500px; /* Menentukan tinggi minimum form */
+    margin: 50px auto; /* Memposisikan container di tengah halaman */
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Memberikan bayangan untuk efek 3D */
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Memberikan jarak antar elemen form */
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    padding: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 50px;
+    padding: 10px;
+    background: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #218838;
+}
+
+/* Halaman */
+.page {
+    display: none;
+}
+
+.page:first-child {
+    display: block;
+}
+
+/* Tabel */
+table {
+    width: 100%; /* Membuat tabel mengisi lebar container */
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #f4f4f4;
+}
+
+/* Tombol Hapus */
+button.delete {
+    font-size: 24px; /* Menambah ukuran font untuk ikon */
+    color: white; /* Warna ikon putih */
+    background-color: #ff4d4d; /* Warna latar belakang merah untuk tombol */
+    border: none; /* Menghilangkan border default tombol */
+    padding: 10px 15px; /* Memberikan ruang sekitar ikon */
+    border-radius: 5px; /* Membuat sudut tombol sedikit melengkung */
+    cursor: pointer; /* Menambahkan efek kursor pointer saat hover */
+    transition: background-color 0.3s ease; /* Animasi perubahan warna saat hover */
+    display: inline-flex; /* Gunakan inline-flex agar tombol fleksibel dan disusun horizontal */
+    align-items: center; /* Memastikan ikon vertikal di tengah */
+    justify-content: center; /* Memastikan ikon horizontal di tengah */
+    height: 40px; /* Tentukan tinggi tombol */
+    width: 40px; /* Tentukan lebar tombol */
+}
+
+button.delete:hover {
+    background-color: #e60000; /* Warna merah lebih gelap saat hover */
+}
+
+button.delete:active {
+    background-color: #cc0000; /* Warna saat tombol ditekan */
+}
+
+button.delete i {
+    font-size: 14px; /* Ukuran ikon di dalam tombol */
+}
+
+.notif {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    z-index: 1000;
+    animation: fadeOut 2s forwards;
+}
+
+.success { background-color: #28a745; }
+.error { background-color: #dc3545; }
+
+@keyframes fadeOut {
+    0% { opacity: 1; }
+    100% { opacity: 0; transform: translateY(-20px); }
+}
+
+/* dashboard */
+
+/* Reset default margin dan padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.sidebar-toggle {
+    font-size: 24px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Sidebar */
+aside {
+    position: fixed;
+    top: 0;
+    left: 0; /* Pastikan sidebar mulai dari kiri */
+    width: 250px;
+    height: 100%;
+    background-color: #333;
+    color: white;
+    transition: left 0.3s ease;
+    padding-top: 40px; /* Memberikan ruang yang cukup di atas */
+    padding-bottom: 20px; /* Memberikan ruang di bawah */
+    z-index: 999; /* Menempatkan sidebar di depan konten */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* Menyelaraskan konten dari atas, bukan di tengah */
+    align-items: center; /* Menyelaraskan konten secara horizontal di tengah */
+}
+
+/* Sidebar link */
+aside nav ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 15px;
+    font-size: 14px;
+    text-align: center; /* Memastikan teks dalam link di tengah */
+}
+
+/* Hover efek pada link */
+aside nav ul li:hover {
+    background-color: #575757;
+}
+
+/* Pastikan sidebar muncul saat toggle */
+aside.open {
+    left: 0; /* Posisi sidebar saat tombol ditekan */
+}
+
